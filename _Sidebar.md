@@ -3,7 +3,7 @@
 - [[Home]]
 - [[Table of Contents]]
 - [[New Member Introduction]]
-- [Machine Setup](https://nansongyi.me)
+- [Machine Setup](http://nansongyi.me)
   - [[ME Printing]]
   - [Development](https://personalrobotics.cs.washington.edu/software/development-environment)
 
